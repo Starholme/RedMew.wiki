@@ -17,5 +17,9 @@ https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.find_non_collidin
 
 https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.get_closest
 
+https://lua-api.factorio.com/latest/LuaEntityPrototype.html#LuaEntityPrototype.darkness_for_all_lamps_on
+https://lua-api.factorio.com/latest/LuaEntityPrototype.html#LuaEntityPrototype.min_darkness_to_spawn
+
+
 https://lua-api.factorio.com/latest/LuaEntityPrototype.html - Down to rocket_parts_required
 https://lua-api.factorio.com/latest/LuaEntity.html
