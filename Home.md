@@ -20,6 +20,9 @@ https://lua-api.factorio.com/latest/LuaSurface.html#LuaSurface.get_closest
 https://lua-api.factorio.com/latest/LuaEntityPrototype.html#LuaEntityPrototype.darkness_for_all_lamps_on
 https://lua-api.factorio.com/latest/LuaEntityPrototype.html#LuaEntityPrototype.min_darkness_to_spawn
 
+https://lua-api.factorio.com/latest/LuaRendering.html#LuaRendering.draw_light
 
-https://lua-api.factorio.com/latest/LuaEntityPrototype.html - Down to rocket_parts_required
-https://lua-api.factorio.com/latest/LuaEntity.html
+https://lua-api.factorio.com/latest/LuaRendering.html#LuaRendering.get_players
+
+https://lua-api.factorio.com/latest/LuaPlayer.html#LuaPlayer.add_custom_alert
+https://lua-api.factorio.com/latest/LuaControl.html#LuaControl.position
