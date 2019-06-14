@@ -87,6 +87,7 @@ pseudo:
 	}
 
 
+Cave miner snip: https://github.com/M3wM3w/ComfyFactorio/blob/master/maps/cave_miner.lua#L1040-L1054
 
 wishlist:
 Put a decoration there, to show that it will happen
