@@ -93,6 +93,7 @@ wishlist:
 Put a decoration there, to show that it will happen
 Slowly start creating spawners
 Keep increasing until found by a player (player enters chunk?)
+Weapons in a chunk decrease threat by x% every scan?
 
 
 
